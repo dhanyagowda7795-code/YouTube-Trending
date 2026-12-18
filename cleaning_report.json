@@ -1,0 +1,21 @@
+{
+  "before_rows": 40881,
+  "before_cols": 16,
+  "before_nulls": 1296,
+  "before_dupes": 0,
+  "before_neg_views": 0,
+  "before_neg_likes": 0,
+  "before_neg_dislikes": 0,
+  "before_neg_comments": 0,
+  "bool_coercion": "Standardised True/False strings \u2192 Python bool for 3 flag columns",
+  "bad_dates": 0,
+  "bad_publish_times": 0,
+  "removed_neg_rows": 0,
+  "removed_full_dupes": 0,
+  "whitespace_trimmed": "title, channel_title, tags, description",
+  "null_description": 1296,
+  "after_rows": 40881,
+  "after_cols": 18,
+  "after_nulls": 1296,
+  "derived_cols": "days_to_trend, like_rate, engagement_rate"
+}

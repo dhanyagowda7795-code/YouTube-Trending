@@ -1,0 +1,50 @@
+{
+  "likes": {
+    "pearson_vs_views": 0.8097,
+    "spearman_vs_views": 0.7962,
+    "strength": "strong",
+    "direction": "positive"
+  },
+  "dislikes": {
+    "pearson_vs_views": 0.5565,
+    "spearman_vs_views": 0.8643,
+    "strength": "strong",
+    "direction": "positive"
+  },
+  "comment_count": {
+    "pearson_vs_views": 0.6484,
+    "spearman_vs_views": 0.7264,
+    "strength": "strong",
+    "direction": "positive"
+  },
+  "like_rate": {
+    "pearson_vs_views": 0.0067,
+    "spearman_vs_views": 0.0906,
+    "strength": "weak",
+    "direction": "positive"
+  },
+  "dislike_rate": {
+    "pearson_vs_views": 0.0365,
+    "spearman_vs_views": 0.0894,
+    "strength": "weak",
+    "direction": "positive"
+  },
+  "comment_rate": {
+    "pearson_vs_views": -0.059,
+    "spearman_vs_views": -0.1356,
+    "strength": "weak",
+    "direction": "negative"
+  },
+  "engagement": {
+    "pearson_vs_views": -0.0042,
+    "spearman_vs_views": 0.0521,
+    "strength": "weak",
+    "direction": "positive"
+  },
+  "days_to_trend": {
+    "pearson_vs_views": 0.0029,
+    "spearman_vs_views": 0.5315,
+    "strength": "moderate",
+    "direction": "positive"
+  }
+}

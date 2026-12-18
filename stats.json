@@ -1,0 +1,21 @@
+{
+  "total_records": 40881,
+  "unique_videos": 24427,
+  "unique_channels": 5076,
+  "date_range_start": "2017-11-14",
+  "date_range_end": "2018-06-14",
+  "total_views": 20420922279,
+  "avg_views": 835997,
+  "median_views": 287976,
+  "max_views": 137843120,
+  "avg_likes": 25835,
+  "avg_dislikes": 1278,
+  "avg_comments": 3377,
+  "top_video_title": "YouTube Rewind: The Shape of 2017 | #YouTubeRewind",
+  "top_video_channel": "YouTube Spotlight",
+  "top_video_views": 137843120,
+  "top_category": "Entertainment",
+  "top_category_count": 13451,
+  "top_channel": "T-Series",
+  "top_channel_views": 342015089
+}
